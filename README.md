@@ -236,9 +236,14 @@ More detail: [docs/MODELS_AND_LIMITATIONS.md](docs/MODELS_AND_LIMITATIONS.md)
 
 Course: Deep Learning in Medical Image and Video Analysis
 
-| Name | Student ID |
+| Student ID | Name |
 |---|---|
-| _(add team members)_ | |
+| 66070203 | สิดาพร จิตระวีรรณ |
+| 67070112 | พัชณกัญญ์ คชาวุธากร |
+| 67070147 | ยานวี ดูเบย์ |
+| 67070158 | วราภรณ์ สร้างคำ |
+| 67070201 | กตวรรณ จิตราวรญากุล |
+| 67070291 | อนัญญา กาศโอสถ |
 
 ## License
 
