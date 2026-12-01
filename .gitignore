@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Secrets / local config
+.env
+*.local.json
+
+# Run outputs and logs
+outputs/
+runs/
+wandb/
+*.log
+
+# Weights auto-downloaded by Ultralytics into the repo root
+/yolov8*.pt
+/yolo11*.pt
+
+# Large datasets (download separately, see docs/DATA_SOURCES.md)
+AIC21_Track1_Vehicle_Counting/
+classification_ready/
+vehicle_classification_dataset/
+data/full/
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

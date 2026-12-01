@@ -1,0 +1,4 @@
+﻿location_group,split,cameras,images,grouping_basis,car,truck,bus,motorcycle,bicycle
+aic_location_01,valid,cam_1 | cam_2 | cam_3 | cam_10 | cam_11 | cam_12 | cam_13,21970,"Conservative grouping of highway/divided-road scenes; camera 1/2/3 and camera 10/11/12/13 suspected connected road families; grouped together as a precaution, not GPS-confirmed one intersection.",19594,2352,17,7,0
+aic_location_02,train,cam_4 | cam_5 | cam_6 | cam_7,99242,Strong overlapping intersection evidence for cameras 4/5/6; camera 7 included conservatively as a possibly related approach/corridor.,91565,7478,89,110,0
+aic_location_03,test,cam_8 | cam_9 | cam_14 | cam_15 | cam_16 | cam_17 | cam_18 | cam_19 | cam_20,23686,"Conservative grouping of urban street/intersection scenes, including suspected camera 16/17 overlap. Whole urban family held together; not a claim that every camera is one exact location.",22301,1267,112,6,0

@@ -1,0 +1,66 @@
+{
+  "model": "convnext_nano",
+  "run": "convnext_nano",
+  "split": "test",
+  "n_images": 31263,
+  "params_M": 14.955765,
+  "ckpt_size_MB": 59.880475,
+  "img_size": 224,
+  "accuracy": 0.8754438153728049,
+  "balanced_accuracy": 0.8691265962810913,
+  "macro_f1": 0.8196147035768453,
+  "weighted_f1": 0.8939065197301486,
+  "per_class": {
+    "bicycle": {
+      "precision": 0.8800489596083231,
+      "recall": 0.893167701863354,
+      "f1": 0.8865598027127004,
+      "support": 805
+    },
+    "car": {
+      "precision": 0.981293019720451,
+      "recall": 0.8791948847943702,
+      "f1": 0.9274425287356322,
+      "support": 26431
+    },
+    "motorcycle": {
+      "precision": 0.8853305785123967,
+      "recall": 0.8853305785123967,
+      "f1": 0.8853305785123967,
+      "support": 968
+    },
+    "bus": {
+      "precision": 0.9128686327077749,
+      "recall": 0.8620253164556962,
+      "f1": 0.88671875,
+      "support": 790
+    },
+    "truck": {
+      "precision": 0.37101564046723423,
+      "recall": 0.8259144997796386,
+      "f1": 0.5120218579234973,
+      "support": 2269
+    }
+  },
+  "per_source": [
+    {
+      "source": "aic21",
+      "n": 23686,
+      "accuracy": 0.8793380055729123,
+      "macro_f1": 0.8058215291946379,
+      "classes": "car motorcycle bus truck"
+    },
+    {
+      "source": "coco",
+      "n": 7577,
+      "accuracy": 0.8632704236505213,
+      "macro_f1": 0.8477072025276244,
+      "classes": "bicycle car motorcycle bus truck"
+    }
+  ],
+  "device": "Tesla T4",
+  "latency_ms_bs1": 8.000448499988124,
+  "throughput_img_s_bs1": 124.99299258053901,
+  "latency_ms_bs32": 37.86522147998767,
+  "throughput_img_s_bs32": 845.1026759981446
+}

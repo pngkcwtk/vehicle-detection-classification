@@ -1,0 +1,38 @@
+{
+  "data_root": "/content/data",
+  "manifest": "manifest.csv",
+  "model": "convnext_nano",
+  "out": "/content/drive/MyDrive/Vehicle_Classification/vehicle_cls_results_224",
+  "run_name": null,
+  "img_size": 224,
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 0.0003,
+  "weight_decay": 0.05,
+  "warmup_epochs": 1.0,
+  "loss": "focal",
+  "label_smoothing": 0.1,
+  "sampler": "none",
+  "epoch_fraction": 0.3,
+  "max_train": 0,
+  "patience": 5,
+  "workers": 2,
+  "no_pretrained": false,
+  "no_amp": false,
+  "seed": 42,
+  "resume": null,
+  "class_names": [
+    "bicycle",
+    "car",
+    "motorcycle",
+    "bus",
+    "truck"
+  ],
+  "train_counts": [
+    5626,
+    126337,
+    7115,
+    5152,
+    15663
+  ]
+}

@@ -1,0 +1,3 @@
+source,n,accuracy,macro_f1,classes
+aic21,23686,0.8793380055729123,0.8058215291946379,car motorcycle bus truck
+coco,7577,0.8632704236505213,0.8477072025276244,bicycle car motorcycle bus truck

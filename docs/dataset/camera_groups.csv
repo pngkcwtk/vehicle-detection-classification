@@ -1,0 +1,21 @@
+﻿camera_id,split,folder,clips,images,car,truck,bus,motorcycle,bicycle,location_group
+cam_1,valid,aic21/valid/cam_1,cam_1.mp4 | cam_1_dawn.mp4 | cam_1_rain.mp4,2260,2017,234,9,0,0,aic_location_01
+cam_2,valid,aic21/valid/cam_2,cam_2.mp4 | cam_2_rain.mp4,5501,4951,541,4,5,0,aic_location_01
+cam_3,valid,aic21/valid/cam_3,cam_3.mp4 | cam_3_rain.mp4,9891,9126,760,4,1,0,aic_location_01
+cam_4,train,aic21/train/cam_4,cam_4.mp4 | cam_4_dawn.mp4 | cam_4_rain.mp4,23439,21938,1460,8,33,0,aic_location_02
+cam_5,train,aic21/train/cam_5,cam_5.mp4 | cam_5_dawn.mp4 | cam_5_rain.mp4,21583,20186,1334,6,57,0,aic_location_02
+cam_6,train,aic21/train/cam_6,cam_6.mp4 | cam_6_snow.mp4,19887,19325,550,0,12,0,aic_location_02
+cam_7,train,aic21/train/cam_7,cam_7.mp4 | cam_7_dawn.mp4 | cam_7_rain.mp4,34333,30116,4134,75,8,0,aic_location_02
+cam_8,test,aic21/test/cam_8,cam_8.mp4,844,811,18,15,0,0,aic_location_03
+cam_9,test,aic21/test/cam_9,cam_9.mp4,2576,2427,110,39,0,0,aic_location_03
+cam_10,valid,aic21/valid/cam_10,cam_10.mp4,1457,1310,147,0,0,0,aic_location_01
+cam_11,valid,aic21/valid/cam_11,cam_11.mp4,1243,930,312,0,1,0,aic_location_01
+cam_12,valid,aic21/valid/cam_12,cam_12.mp4,1038,846,192,0,0,0,aic_location_01
+cam_13,valid,aic21/valid/cam_13,cam_13.mp4,580,414,166,0,0,0,aic_location_01
+cam_14,test,aic21/test/cam_14,cam_14.mp4,1249,1241,8,0,0,0,aic_location_03
+cam_15,test,aic21/test/cam_15,cam_15.mp4,2903,2653,209,41,0,0,aic_location_03
+cam_16,test,aic21/test/cam_16,cam_16.mp4,2446,2392,54,0,0,0,aic_location_03
+cam_17,test,aic21/test/cam_17,cam_17.mp4,3312,2953,359,0,0,0,aic_location_03
+cam_18,test,aic21/test/cam_18,cam_18.mp4,4074,3846,228,0,0,0,aic_location_03
+cam_19,test,aic21/test/cam_19,cam_19.mp4,4089,3948,135,0,6,0,aic_location_03
+cam_20,test,aic21/test/cam_20,cam_20.mp4,2193,2030,146,17,0,0,aic_location_03

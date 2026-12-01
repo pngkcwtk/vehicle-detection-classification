@@ -1,0 +1,9 @@
+{
+  "source": "AIC21 Track1 Dataset_A/cam_7.mp4",
+  "start_sec": 0,
+  "frames": 80,
+  "fps": 8.0,
+  "width": 1280,
+  "height": 960,
+  "transformation": "First 10 seconds decoded and re-encoded with OpenCV mp4v at original resolution/FPS. Compression can alter detections."
+}

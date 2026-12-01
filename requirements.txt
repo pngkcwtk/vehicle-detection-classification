@@ -1,0 +1,12 @@
+# Keep the CUDA-compatible torch/torchvision pair supplied by Colab.
+torch>=2.0
+torchvision>=0.15
+ultralytics==8.4.175
+numpy==1.26.4
+opencv-python==4.11.0.86
+matplotlib>=3.7
+pandas>=2.0
+scipy>=1.10
+lap>=0.5.12
+PyYAML>=6.0
+tqdm>=4.65
